@@ -26,10 +26,10 @@ export const about = {
   ],
   // Numbers only: what can be counted and checked on this page
   highlights: [
-    { value: '3', label: 'full-stack apps live online' },
-    { value: '8', label: 'projects on this page' },
-    { value: '94', label: 'automated tests in GAMMAX' },
-    { value: '8–12 AM', label: 'free for an internship every morning' },
+    { value: '3', label: 'Full-stack apps live online' },
+    { value: '8', label: 'Projects completed' },
+    { value: '4', label: 'Certificates from ETEC Center' },
+    { value: '8–12 AM', label: 'Available for a part-time internship' },
   ],
 }
 
