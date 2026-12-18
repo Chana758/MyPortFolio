@@ -30,7 +30,7 @@ export const projects = [
     description:
       'Online shop for gaming gear in Cambodia. Customers pay with KHQR or cash on delivery; totals are calculated on the server and stock is locked so the last item is never sold twice. Staff use an order center for orders, payments, refunds and printed invoices. Laravel API with role-based permissions and 94 feature tests. The free server can take about a minute to wake up.',
     image: p8,
-    tags: ['React.js', 'Redux', 'Tailwind CSS', 'Vite', 'JavaScript', 'Laravel', 'PostgreSQL', 'REST API', 'Docker'],
+    tags: ['React.js', 'Redux Toolkit', 'Tailwind CSS', 'Vite', 'JavaScript', 'Laravel', 'PostgreSQL', 'REST API', 'Docker'],
     links: [
       { label: 'Live demo', url: 'https://ec-gamax.vercel.app' },
       { label: 'Frontend', url: `${GH}/EC-GAMAX-Front` },

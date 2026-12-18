@@ -19,8 +19,14 @@ import { skillCategories } from '@/data/skills.js'
         <div v-for="(cat, i) in skillCategories" :key="cat.id" data-reveal :style="`--i: ${i}`">
           <Card hoverable padding="md" class="h-full">
             <h3 class="mb-4 text-lg font-semibold text-text-primary">{{ cat.title }}</h3>
-            <div class="flex flex-wrap gap-2">
+            <div v-if="cat.skills" class="flex flex-wrap gap-2">
               <Badge v-for="skill in cat.skills" :key="skill" :variant="cat.tone">{{ skill }}</Badge>
+            </div>
+            <div v-for="g in cat.groups" :key="g.label" class="mt-3 first-of-type:mt-0">
+              <p class="mb-2 text-xs font-medium text-text-muted">{{ g.label }}</p>
+              <div class="flex flex-wrap gap-2">
+                <Badge v-for="skill in g.skills" :key="skill" :variant="g.tone">{{ skill }}</Badge>
+              </div>
             </div>
           </Card>
         </div>

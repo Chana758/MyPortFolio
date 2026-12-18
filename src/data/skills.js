@@ -1,40 +1,47 @@
+/**
+ * Skills shown in the Skills section.
+ * Rule: only list what is used in a project on this site, so every chip can be shown in an interview.
+ * tone: 'default' | 'accent' (highlighted) | 'muted' (greyed)
+ * A card can use `groups` instead of `skills` to show several labelled rows.
+ */
 export const skillCategories = [
-  { id: 'frontend', title: 'Frontend', tone: 'default', skills: ['Vue.js', 'Pinia', 'React.js', 'Redux Toolkit', 'JavaScript', 'Tailwind CSS', 'HTML', 'CSS'] },
-  { id: 'backend', title: 'Backend', tone: 'default', skills: ['Laravel', 'PHP', 'REST API', 'Sanctum', 'Authentication', 'RBAC', 'PHPUnit'] },
+  {
+    id: 'frontend',
+    title: 'Frontend',
+    tone: 'default',
+    skills: ['Vue.js', 'Pinia', 'React.js', 'Redux Toolkit', 'JavaScript', 'Tailwind CSS', 'HTML', 'CSS'],
+  },
+  {
+    id: 'backend',
+    title: 'Backend',
+    tone: 'default',
+    skills: ['Laravel', 'PHP', 'REST API', 'Sanctum (auth)', 'Role-based access', 'PHPUnit'],
+  },
   {
     id: 'database',
     title: 'Database',
     tone: 'default',
-    skills: [
-      'MySQL',
-      'PostgreSQL',
-      'TiDB Cloud (MySQL-compatible)',
-      'Supabase (PostgreSQL)',
-      'Neon (PostgreSQL)',
-      'Firebase',
-    ],
+    skills: ['PostgreSQL', 'MySQL', 'Firebase Firestore'],
   },
   {
-  id: 'tools',
-  title: 'Tools',
-  tone: 'default',
-  skills: ['Git', 'GitHub', 'Docker', 'Postman', 'VS Code', 'MySQL Workbench', 'DBeaver', 'XAMPP'],
-},
-{ 
-  id: 'deploy', 
-  title: 'Deployment', 
-  tone: 'default', 
-  skills: ['Vercel', 'Render', 'Neon', 'Docker'] },
-  { 
-    id: 'learning', 
-    title: 'Learning now', 
-    tone: 'accent', 
-    skills: ['TypeScript', 'Spring Boot'] 
+    id: 'integrations',
+    title: 'Payments & real-time',
+    tone: 'default',
+    skills: ['KHQR (Bakong)', 'Laravel Reverb', 'Telegram Bot API'],
   },
-  { 
-    id: 'basic', 
-    title: 'Basic knowledge', 
-    tone: 'muted', 
-    skills: ['Python (statistics)', 'Java'] 
- },
+  {
+    id: 'deploy',
+    title: 'Deployment & tools',
+    tone: 'default',
+    skills: ['Render', 'Vercel', 'Neon', 'TiDB Cloud', 'Docker (basic)', 'Git', 'GitHub', 'Postman'],
+  },
+  {
+    // One card, two rows: what I am learning, and what I only know the basics of
+    id: 'learning',
+    title: 'Learning & basics',
+    groups: [
+      { label: 'Learning now', tone: 'accent', skills: ['TypeScript', 'Spring Boot'] },
+      { label: 'Basics (studied, no project yet)', tone: 'muted', skills: ['Java', 'Python', 'C++'] },
+    ],
+  },
 ]

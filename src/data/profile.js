@@ -17,16 +17,19 @@ export const profile = {
 
 export const about = {
   headline: 'About me',
+  // Each paragraph says something the rest of the page does not:
+  // why I build, how I work, what I want next. Stack and school are in Hero, Skills and Education.
   paragraphs: [
-    'I am a third-year IT student at the Royal University of Phnom Penh (RUPP). I like building complete web applications, from the database to the screen the user sees.',
-    'So far I have built 3 full-stack systems, each with a separate frontend and REST API, and all 3 are live online. I also built 4 frontend websites. I work mostly with React, Vue.js, Laravel and PostgreSQL, and I deploy with Docker, Render, Vercel and Neon.',
-    'I am now learning TypeScript and Spring Boot by building a SaaS application. I am looking for an internship where I can work on real projects with a team.',
+    'I like building software that solves a real problem. For my practicum, my teammate and I built Smart Nexus, a library system that replaces paper loan books and cash fines: staff scan a card instead of writing, fines add up by themselves, and members pay by KHQR.',
+    'I take a project from the database to the live site: design the tables, build the API, build the screens, write tests and deploy. When something breaks only in production, I find out why. Once, a login form disappeared online because of a single "@" in a translation file.',
+    'I am looking for a part-time internship where I can work in a team, get my code reviewed and learn how real products are built.',
   ],
+  // Numbers only: what can be counted and checked on this page
   highlights: [
-    { label: 'Education', value: 'ITE @ RUPP, Year 3' },
-    { label: 'Focus', value: 'Full-stack web development' },
-    { label: 'Learning now', value: 'TypeScript, Spring Boot' },
-    { label: 'Looking for', value: 'Part-time internship' },
+    { value: '3', label: 'full-stack apps live online' },
+    { value: '8', label: 'projects on this page' },
+    { value: '94', label: 'automated tests in GAMMAX' },
+    { value: '8–12 AM', label: 'free for an internship every morning' },
   ],
 }
 
