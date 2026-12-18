@@ -108,7 +108,7 @@ const handleSubmit = async () => {
                 :key="s.label"
                 :href="s.url"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 class="inline-flex items-center gap-2 rounded-xl border border-border bg-surface-overlay px-4 py-2.5 text-sm font-medium text-text-primary transition-all duration-200 hover:border-accent hover:bg-accent hover:text-white"
               >
                 {{ s.label }}

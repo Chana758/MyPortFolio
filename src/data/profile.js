@@ -11,7 +11,7 @@ export const profile = {
   email: 'csam26176@gmail.com',
   github: 'https://github.com/Chana758',
   telegram: 'https://t.me/CHANNA_SM',
-  linkedin: 'https://www.linkedin.com/in/sam-channa',
+  linkedin: 'https://www.linkedin.com/in/sam-channa-9416b644a',
   resumeUrl: '/Sam_Channa_CV.pdf',
 }
 
