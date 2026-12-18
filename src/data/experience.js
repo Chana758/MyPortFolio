@@ -1,7 +1,7 @@
-import frontendImg from '@/assets/certificates/frontend.jpg'
-import laravelImg from '@/assets/certificates/laravel.jpg'
-import htmlCssImg from '@/assets/certificates/html-css.jpg'
-import cppImg from '@/assets/certificates/cpp.jpg'
+import frontendImg from '@/assets/certificates/frontend.webp'
+import laravelImg from '@/assets/certificates/laravel.webp'
+import htmlCssImg from '@/assets/certificates/html-css.webp'
+import cppImg from '@/assets/certificates/cpp.webp'
 
 /**
  * Education timeline (newest first).
@@ -15,19 +15,16 @@ export const timeline = [
     location: 'Phnom Penh, Cambodia',
     highlights: [
       'Coursework in web development, databases and algorithms',
-      'Group and personal full-stack software projects',
+      'Practicum: Smart Nexus LMS, a library system for a university library (team of 2)',
     ],
   },
   {
     id: 'high-school',
     title: 'High School Diploma, Grade A',
-    organization: 'National High School',
-    period: '2019 — 2024', // TODO: check the years
+    organization: 'National High School Examination',
+    period: '2024',
     location: 'Cambodia',
-    highlights: [
-      'Graduated with Grade A in the National Examination',
-      'Strong foundation in mathematics and logical thinking',
-    ],
+    highlights: [],
   },
 ]
 
@@ -37,14 +34,14 @@ export const timeline = [
  */
 export const certificates = [
   {
-    title: 'Basic / Advance PHP, Ajax, Laravel & Project Courses',
+    title: 'Basic / Advanced PHP, Ajax, Laravel & Project Courses',
     issuer: 'ETEC Center',
     year: 'January 2026',
     image: laravelImg,
     id: '000191056ETEC',
   },
   {
-    title: '4th IT Scholarship Training Course (Frontend)',
+    title: '4th IT Scholarship Training Course: HTML, CSS, Bootstrap, JavaScript, React, Vue & Project',
     issuer: 'ETEC Center',
     year: 'November 2025',
     image: frontendImg,

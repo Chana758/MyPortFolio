@@ -46,9 +46,9 @@ import { profile } from '@/data/profile.js'
         </div>
       </div>
 
-      <div class="animate-fade-up hidden lg:flex lg:justify-center" style="--d: 0.4s">
+      <div class="animate-fade-up order-first flex justify-center lg:order-none" style="--d: 0.4s">
         <div class="animate-float rounded-full bg-gradient-to-br from-accent/60 to-accent-hover/30 p-2 shadow-2xl shadow-accent/20">
-          <img :src="channaPhoto" :alt="`Photo of ${profile.name}`" class="h-80 w-80 rounded-full object-cover" />
+          <img :src="channaPhoto" :alt="`Photo of ${profile.name}`" class="h-36 w-36 rounded-full object-cover sm:h-48 sm:w-48 lg:h-80 lg:w-80" />
         </div>
       </div>
     </div>

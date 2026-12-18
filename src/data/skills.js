@@ -1,6 +1,6 @@
 export const skillCategories = [
-  { id: 'frontend', title: 'Frontend', tone: 'default', skills: ['React.js', 'Vue.js', 'JavaScript', 'HTML', 'CSS'] },
-  { id: 'backend', title: 'Backend', tone: 'default', skills: ['Laravel', 'PHP', 'REST API', 'Authentication', 'RBAC'] },
+  { id: 'frontend', title: 'Frontend', tone: 'default', skills: ['Vue.js', 'Pinia', 'React.js', 'Redux Toolkit', 'JavaScript', 'Tailwind CSS', 'HTML', 'CSS'] },
+  { id: 'backend', title: 'Backend', tone: 'default', skills: ['Laravel', 'PHP', 'REST API', 'Sanctum', 'Authentication', 'RBAC', 'PHPUnit'] },
   {
     id: 'database',
     title: 'Database',

@@ -4,6 +4,8 @@ My personal portfolio: who I am, my skills, the projects I have built, my educat
 
 Built with **Vue 3** (Composition API), **Vite** and **Tailwind CSS 4**.
 
+**Live:** [my-port-folio-ten-red.vercel.app](https://my-port-folio-ten-red.vercel.app)
+
 ![Portfolio home](docs/screenshot.jpg)
 
 ---

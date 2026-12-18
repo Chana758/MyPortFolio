@@ -6,11 +6,12 @@ export const profile = {
   name: 'Sam Channa',
   role: 'Full-Stack Developer',
   tagline:
-    'Third-year IT student at RUPP. I build full-stack web apps with React, Vue.js, Laravel and PostgreSQL, and I am looking for an internship.',
+    'Third-year IT Engineering student at RUPP. I build and deploy full-stack web apps with Vue.js, React, Laravel and PostgreSQL, and I am looking for a part-time internship.',
   location: 'Phnom Penh, Cambodia',
   email: 'csam26176@gmail.com',
   github: 'https://github.com/Chana758',
-  telegram: 'https://t.me/CHANNA_SM', 
+  telegram: 'https://t.me/CHANNA_SM',
+  linkedin: 'https://www.linkedin.com/in/sam-channa',
   resumeUrl: '/Sam_Channa_CV.pdf',
 }
 
@@ -25,7 +26,7 @@ export const about = {
     { label: 'Education', value: 'ITE @ RUPP, Year 3' },
     { label: 'Focus', value: 'Full-stack web development' },
     { label: 'Learning now', value: 'TypeScript, Spring Boot' },
-    { label: 'Looking for', value: 'Internship' },
+    { label: 'Looking for', value: 'Part-time internship' },
   ],
 }
 
