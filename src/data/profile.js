@@ -6,7 +6,7 @@ export const profile = {
   name: 'Sam Channa',
   role: 'Full-Stack Developer',
   tagline:
-    'Third-year IT student at RUPP. I build full-stack web apps with Laravel, Vue.js and PostgreSQL, and I am looking for an internship.',
+    'Third-year IT student at RUPP. I build full-stack web apps with React, Vue.js, Laravel and PostgreSQL, and I am looking for an internship.',
   location: 'Phnom Penh, Cambodia',
   email: 'csam26176@gmail.com',
   github: 'https://github.com/Chana758',
@@ -18,7 +18,7 @@ export const about = {
   headline: 'About me',
   paragraphs: [
     'I am a third-year IT student at the Royal University of Phnom Penh (RUPP). I like building complete web applications, from the database to the screen the user sees.',
-    'So far I have built 3 full-stack systems, each with a separate frontend and REST API, and 4 frontend websites that are live on the web. I work mostly with Laravel, Vue.js and PostgreSQL.',
+    'So far I have built 3 full-stack systems, each with a separate frontend and REST API, and all 3 are live online. I also built 4 frontend websites. I work mostly with React, Vue.js, Laravel and PostgreSQL, and I deploy with Docker, Render, Vercel and Neon.',
     'I am now learning TypeScript and Spring Boot by building a SaaS application. I am looking for an internship where I can work on real projects with a team.',
   ],
   highlights: [

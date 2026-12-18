@@ -48,7 +48,7 @@ export const certificates = [
     issuer: 'ETEC Center',
     year: 'November 2025',
     image: frontendImg,
-    // id: 'ETEC-FE-2025', // TODO: keep only if this number is printed on the certificate
+    id: '000176209ETEC',
   },
   {
     title: 'HTML, CSS, Tailwind & Project Courses',

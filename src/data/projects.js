@@ -1,14 +1,42 @@
-import p1 from '../assets/images/hotel.png'
-import p2 from '../assets/images/crypto.png'
-import p3 from '../assets/images/khmer_tourist.png'
-import p4 from '../assets/images/lumiere.png'
-import p5 from '../assets/images/coffee.png'
-import p6 from '../assets/images/food.png'
-import p7 from '../assets/images/library.png'
-import p8 from '../assets/images/gamax.png'
+import p1 from '../assets/images/hotel.webp'
+import p2 from '../assets/images/crypto.webp'
+import p3 from '../assets/images/khmer_tourist.webp'
+import p4 from '../assets/images/lumiere.webp'
+import p5 from '../assets/images/coffee.webp'
+import p6 from '../assets/images/food.webp'
+import p7 from '../assets/images/library.webp'
+import p8 from '../assets/images/gamax.webp'
 const GH = 'https://github.com/Chana758'
 
 export const projects = [
+  {
+    id: 'library',
+    type: 'fullstack',
+    title: 'Smart Nexus LMS',
+    description:
+      'University library system that replaces paper loan books and cash fines. Staff scan a member card, then the book; overdue fines are added daily and paid by KHQR, marked paid only when Bakong confirms. Door kiosk, reservations, member cards, reports, Khmer/English. Team project with Vyza. Free server: the first load takes about a minute.',
+    image: p7,
+    tags: ['Vue.js', 'Pinia', 'Tailwind CSS', 'Laravel', 'PostgreSQL', 'REST API', 'KHQR', 'Docker'],
+    links: [
+      { label: 'Live demo', url: 'https://smart-nexus-lms.vercel.app' },
+      { label: 'Frontend', url: `${GH}/SYSTEM_LMS` },
+      { label: 'Backend', url: `${GH}/SYSTEM_LMS_API` },
+    ],
+  },
+  {
+    id: 'gamax',
+    type: 'fullstack',
+    title: 'GAMMAX E-Commerce',
+    description:
+      'Online shop for gaming gear in Cambodia. Customers pay with KHQR or cash on delivery; totals are calculated on the server and stock is locked so the last item is never sold twice. Staff use an order center for orders, payments, refunds and printed invoices. Laravel API with role-based permissions and 94 feature tests. The free server can take about a minute to wake up.',
+    image: p8,
+    tags: ['React.js', 'Redux', 'Tailwind CSS', 'Vite', 'JavaScript', 'Laravel', 'PostgreSQL', 'REST API', 'Docker'],
+    links: [
+      { label: 'Live demo', url: 'https://ec-gamax.vercel.app' },
+      { label: 'Frontend', url: `${GH}/EC-GAMAX-Front` },
+      { label: 'Backend', url: `${GH}/GAMAX_API` },
+    ],
+  },
   {
   id: 'food-shop',
   type: 'fullstack',
@@ -24,32 +52,6 @@ export const projects = [
     ],
   },
   {
-    id: 'library',
-    type: 'fullstack',
-    title: 'Library Management',
-    description:
-      'Smart Nexus LMS: a bilingual (Khmer/English) library system with role-based access. Covers borrowing and returns, overdue tracking, reservations, fines, QR scanning, member cards, reports, notifications and backup/restore.',
-    image: p7,
-    tags: ['Vue.js','Vite', 'Tailwind CSS','JavaScript','Laravel', 'PostgreSQL', 'REST API','Docker'],
-    links: [
-      { label: 'Frontend', url: `${GH}/SYSTEM_LMS` },
-      { label: 'Backend', url: `${GH}/SYSTEM_LMS_API` },
-    ],
-  },
-  {
-    id: 'gamax',
-    type: 'fullstack',
-    title: 'GAMAX E-Commerce',
-    description:
-      'E-commerce platform with a React frontend using Redux for state management, connected to a Laravel REST API.',
-    image: p8,
-    tags: ['React.js', 'Redux', 'Tailwind CSS', 'Vite', 'JavaScript', 'Laravel', 'PostgreSQL', 'REST API','Docker'],
-    links: [
-      { label: 'Frontend', url: `${GH}/EC-GAMAX-Front` },
-      { label: 'Backend', url: `${GH}/E-Commers_GAMIX` },
-    ],
-  },
-  {
     id: 'hotel',
     type: 'fullstack',
     title: 'KETO Hotel Booking',
@@ -60,9 +62,8 @@ export const projects = [
     links: [
       { label: 'Live demo', url: 'https://hotel-2xmb.onrender.com' },
       { label: 'Code', url: `${GH}/Hotel` },
-  ],
+  ], 
 },
-
   {
     id: 'cryptography',
     type: 'frontend',
@@ -102,7 +103,7 @@ export const projects = [
     { label: 'Code', url: `${GH}/Skincare_Firebase` },
   ],
 },
-{
+  {
   id: 'brew-soul',
   type: 'frontend',
   title: 'Brew & Soul',

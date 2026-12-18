@@ -1,5 +1,5 @@
 export const skillCategories = [
-  { id: 'frontend', title: 'Frontend', tone: 'default', skills: ['Vue.js', 'React.js', 'JavaScript', 'HTML', 'CSS'] },
+  { id: 'frontend', title: 'Frontend', tone: 'default', skills: ['React.js', 'Vue.js', 'JavaScript', 'HTML', 'CSS'] },
   { id: 'backend', title: 'Backend', tone: 'default', skills: ['Laravel', 'PHP', 'REST API', 'Authentication', 'RBAC'] },
   {
     id: 'database',
@@ -10,6 +10,7 @@ export const skillCategories = [
       'PostgreSQL',
       'TiDB Cloud (MySQL-compatible)',
       'Supabase (PostgreSQL)',
+      'Neon (PostgreSQL)',
       'Firebase',
     ],
   },
@@ -23,7 +24,7 @@ export const skillCategories = [
   id: 'deploy', 
   title: 'Deployment', 
   tone: 'default', 
-  skills: ['Vercel', 'Render'] },
+  skills: ['Vercel', 'Render', 'Neon', 'Docker'] },
   { 
     id: 'learning', 
     title: 'Learning now', 
