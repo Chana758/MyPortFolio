@@ -8,15 +8,16 @@ import p7 from '../assets/images/library.webp'
 import p8 from '../assets/images/gamax.webp'
 const GH = 'https://github.com/Chana758'
 
+// Keep each description to 1-2 sentences and at most 5 tags, so the cards line up.
 export const projects = [
   {
     id: 'library',
     type: 'fullstack',
     title: 'Smart Nexus LMS',
     description:
-      'University library system that replaces paper loan books and cash fines. Staff scan a member card, then the book; overdue fines are added daily and paid by KHQR, marked paid only when Bakong confirms. Door kiosk, reservations, member cards, reports, Khmer/English. Team project with Vyza. Free server: the first load takes about a minute.',
+      'Library system for a university in Phnom Penh. Staff scan a member card, then the book; overdue fines add up every day and are paid by KHQR, confirmed by Bakong. Khmer and English. Team project with Vyza.',
     image: p7,
-    tags: ['Vue.js', 'Pinia', 'Tailwind CSS', 'Laravel', 'PostgreSQL', 'REST API', 'KHQR', 'Docker'],
+    tags: ['Vue.js', 'Pinia', 'Laravel', 'PostgreSQL', 'KHQR'],
     links: [
       { label: 'Live demo', url: 'https://smart-nexus-lms.vercel.app' },
       { label: 'Frontend', url: `${GH}/SYSTEM_LMS` },
@@ -28,9 +29,9 @@ export const projects = [
     type: 'fullstack',
     title: 'GAMMAX E-Commerce',
     description:
-      'Online shop for gaming gear in Cambodia. Customers pay with KHQR or cash on delivery; totals are calculated on the server and stock is locked so the last item is never sold twice. Staff use an order center for orders, payments, refunds and printed invoices. Laravel API with role-based permissions and 94 feature tests. The free server can take about a minute to wake up.',
+      'Online shop for gaming gear with KHQR or cash on delivery. Prices are checked on the server and stock is locked, so the last item is never sold twice. Staff order center with refunds and invoices; 94 feature tests.',
     image: p8,
-    tags: ['React.js', 'Redux Toolkit', 'Tailwind CSS', 'Vite', 'JavaScript', 'Laravel', 'PostgreSQL', 'REST API', 'Docker'],
+    tags: ['React.js', 'Redux Toolkit', 'Laravel', 'PostgreSQL', 'PHPUnit'],
     links: [
       { label: 'Live demo', url: 'https://ec-gamax.vercel.app' },
       { label: 'Frontend', url: `${GH}/EC-GAMAX-Front` },
@@ -38,14 +39,14 @@ export const projects = [
     ],
   },
   {
-  id: 'food-shop',
-  type: 'fullstack',
-  title: 'Food Shop',
-  description:
-    'Restaurant ordering system with Admin, Staff and Customer roles. Manages products, orders, tables and reservations, with a POS that supports cash, card and KHQR payments (simulated). Demo with fake data.',
-  image: p6,
-  tags: ['React.js','Vite', 'Tailwind CSS', 'JavaScript', 'Laravel', 'PostgreSQL', 'REST API','Docker'],
-  links: [
+    id: 'food-shop',
+    type: 'fullstack',
+    title: 'Food Shop',
+    description:
+      'Restaurant ordering system for admins, staff and customers: products, orders, tables and reservations, plus a POS for cash, card and KHQR (simulated).',
+    image: p6,
+    tags: ['React.js', 'Tailwind CSS', 'Laravel', 'PostgreSQL', 'Docker'],
+    links: [
       { label: 'Live demo', url: 'https://food-shop-api.vercel.app' },
       { label: 'Frontend', url: `${GH}/Food_Shop_API` },
       { label: 'Backend', url: `${GH}/Food_Shop_Backend` },
@@ -56,22 +57,22 @@ export const projects = [
     type: 'fullstack',
     title: 'KETO Hotel Booking',
     description:
-      'Hotel booking website started from a free template and extended with a Laravel backend to practice admin panel development. Guests browse rooms, book by date and contact the hotel. Admins manage rooms, bookings, gallery, messages and site settings. Demo with fake data. Hosted on a free plan, so the first load can take about 50 seconds.',
+      'Hotel website built from a free template, with a Laravel admin panel I added: rooms, bookings by date, gallery, messages and site settings.',
     image: p1,
-    tags: ['Laravel', 'PHP', 'Blade', 'Bootstrap', 'MySQL', 'Docker'],
+    tags: ['Laravel', 'Blade', 'Bootstrap', 'MySQL'],
     links: [
       { label: 'Live demo', url: 'https://hotel-2xmb.onrender.com' },
       { label: 'Code', url: `${GH}/Hotel` },
-  ], 
-},
+    ],
+  },
   {
     id: 'cryptography',
     type: 'frontend',
-    title: 'Cryptography',
+    title: 'Cryptography Lab',
     description:
-      'Interactive learning site built with React for classical ciphers, transposition and RSA, with quizzes to test understanding.',
+      'Interactive learning site for classical ciphers, transposition and RSA, with quizzes to test understanding.',
     image: p2,
-    tags: ['React.js', 'Vite','Tailwind CSS','JavaScript'],
+    tags: ['React.js', 'Tailwind CSS'],
     links: [
       { label: 'Live demo', url: 'https://crytography-dusky.vercel.app/' },
       { label: 'Code', url: `${GH}/CRYTOGRAPHY` },
@@ -82,38 +83,38 @@ export const projects = [
     type: 'frontend',
     title: 'KhmerJourney',
     description:
-      'Cambodia tourism website built with React. Explore provinces, temples and cities, with a Phnom Penh explorer and detail pages for each place. Login and sign-up screens are a UI prototype only.',
+      'Cambodia travel guide: provinces, temples and cities, with a Phnom Penh explorer and a page for each place. The login screens are UI only.',
     image: p3,
-    tags: ['React.js', 'Vite', 'JavaScript', 'Tailwind CSS',],
+    tags: ['React.js', 'Tailwind CSS'],
     links: [
       { label: 'Live demo', url: 'https://tourist-cambodia-n9eq.vercel.app' },
       { label: 'Code', url: `${GH}/Tourist_CAMBODIA` },
     ],
   },
   {
-  id: 'lumiere',
-  type: 'frontend',
-  title: 'Lumière',
-  description:
-    'Skincare e-commerce platform with a customer storefront, admin dashboard and staff POS. Role-based access (admin, staff, customer) is enforced with Firestore security rules. Demo with fake data and simulated payments.',
-  image: p4,
-  tags: ['React.js','Vite', 'Tailwind CSS', 'JavaScript', 'Firebase', 'Firestore',],
-  links: [
-    { label: 'Live demo', url: 'https://skincare-firebase.vercel.app' },
-    { label: 'Code', url: `${GH}/Skincare_Firebase` },
-  ],
-},
+    id: 'lumiere',
+    type: 'frontend',
+    title: 'Lumière',
+    description:
+      'Skincare shop with a storefront, admin dashboard and staff POS. Firestore security rules enforce the admin, staff and customer roles. Payments are simulated.',
+    image: p4,
+    tags: ['React.js', 'Tailwind CSS', 'Firebase'],
+    links: [
+      { label: 'Live demo', url: 'https://skincare-firebase.vercel.app' },
+      { label: 'Code', url: `${GH}/Skincare_Firebase` },
+    ],
+  },
   {
-  id: 'brew-soul',
-  type: 'frontend',
-  title: 'Brew & Soul',
-  description:
-    'Responsive coffee shop website built with pure HTML, CSS and JavaScript. Includes light and dark mode, a filterable menu, a testimonial carousel and a gallery with lightbox. The contact form is a demo and does not send messages.',
-  image: p5,
-  tags: ['HTML', 'CSS', 'JavaScript'],
-  links: [
-    { label: 'Live demo', url: 'https://coffee-shop-five-ochre.vercel.app' },
-    { label: 'Code', url: `${GH}/Coffee_Shop` },
-  ],
-},
+    id: 'brew-soul',
+    type: 'frontend',
+    title: 'Brew & Soul',
+    description:
+      'Responsive coffee shop website in plain HTML, CSS and JavaScript: dark mode, filterable menu, testimonial carousel and photo gallery.',
+    image: p5,
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    links: [
+      { label: 'Live demo', url: 'https://coffee-shop-five-ochre.vercel.app' },
+      { label: 'Code', url: `${GH}/Coffee_Shop` },
+    ],
+  },
 ]

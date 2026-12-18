@@ -22,12 +22,12 @@ const visible = computed(() => {
 </script>
 
 <template>
-  <section id="projects" class="border-t border-border-subtle py-20 lg:py-28">
+  <section id="projects" class="border-t border-border-subtle">
     <div class="section-container">
       <div data-reveal>
         <SectionHeading
           title="Projects"
-          subtitle="Full-stack projects have separate frontend and backend repositories. Frontend projects are live on the web."
+          subtitle="Every project has a live demo and its code on GitHub. Full-stack projects have separate frontend and backend repositories."
         />
       </div>
 
@@ -45,13 +45,17 @@ const visible = computed(() => {
         </button>
       </div>
 
+      <p class="mt-6 text-sm text-text-muted" data-reveal>
+        Demos use sample data. Full-stack demos run on free servers, so the first visit can take about a minute to wake up.
+      </p>
+
       <TransitionGroup name="card" tag="div" class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <ProjectCard v-for="p in visible" :key="p?.id" :project="p" />
       </TransitionGroup>
 
       <p class="mt-10 text-sm text-text-secondary" data-reveal>
         More repositories on
-       <a :href="profile.github" target="_blank" rel="noopener noreferrer" class="text-accent-text underline underline-offset-4">GitHub</a>
+       <a :href="profile.github" target="_blank" rel="noopener" class="text-accent-text underline underline-offset-4">GitHub</a>
       </p>
     </div>
   </section>

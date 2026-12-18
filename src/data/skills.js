@@ -41,7 +41,7 @@ export const skillCategories = [
     title: 'Learning & basics',
     groups: [
       { label: 'Learning now', tone: 'accent', skills: ['TypeScript', 'Spring Boot'] },
-      { label: 'Basics (studied, no project yet)', tone: 'muted', skills: ['Java', 'Python', 'C++'] },
+      { label: 'Basics (studied, no project yet)', tone: 'muted', skills: ['Java', 'Python'] },
     ],
   },
 ]

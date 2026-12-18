@@ -27,7 +27,7 @@ import { about } from '@/data/profile.js'
         <div class="grid grid-cols-2 gap-4">
           <div v-for="(h, i) in about.highlights" :key="h.label" data-reveal :style="`--i: ${i + 1}`">
             <Card hoverable padding="md" class="h-full">
-              <p class="text-3xl font-bold tracking-tight text-accent-text">{{ h.value }}</p>
+              <p class="whitespace-nowrap text-2xl font-bold tracking-tight text-accent-text sm:text-3xl">{{ h.value }}</p>
               <p class="mt-2 text-sm text-text-secondary">{{ h.label }}</p>
             </Card>
           </div>

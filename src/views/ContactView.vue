@@ -60,7 +60,7 @@ const handleSubmit = async () => {
 </script>
 
 <template>
-  <section id="contact" class="relative border-t border-border-subtle py-20 lg:py-28">
+  <section id="contact" class="relative border-t border-border-subtle">
     <div class="section-container">
       <div data-reveal class="max-w-2xl">
         <SectionHeading :title="contact.headline" :subtitle="contact.description" />

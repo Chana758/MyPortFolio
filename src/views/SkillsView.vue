@@ -11,7 +11,7 @@ import { skillCategories } from '@/data/skills.js'
       <div data-reveal>
         <SectionHeading
           title="Skills"
-          subtitle="Grouped by how well I know them: what I use, what I am learning, and what I know the basics of."
+          subtitle="Tools I use in the projects below, and what I am learning next."
         />
       </div>
 
