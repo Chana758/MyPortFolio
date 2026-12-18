@@ -15,7 +15,7 @@ export const skillCategories = [
     id: 'backend',
     title: 'Backend',
     tone: 'default',
-    skills: ['Laravel', 'PHP', 'REST API', 'Sanctum (auth)', 'Role-based access', 'PHPUnit'],
+    skills: ['Laravel', 'PHP', 'REST API', 'Eloquent ORM', 'Sanctum (auth)', 'RBAC', 'Queues & jobs', 'PHPUnit'],
   },
   {
     id: 'database',

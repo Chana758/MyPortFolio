@@ -41,7 +41,7 @@ export const projects = [
   {
     id: 'food-shop',
     type: 'fullstack',
-    title: 'Food Shop',
+    title: 'Khmer-Fresh Food Shop',
     description:
       'Restaurant ordering system for admins, staff and customers: products, orders, tables and reservations, plus a POS for cash, card and KHQR (simulated).',
     image: p6,
