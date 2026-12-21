@@ -29,7 +29,7 @@ export const projects = [
     type: 'fullstack',
     title: 'GAMMAX E-Commerce',
     description:
-      'Online shop for gaming gear with KHQR or cash on delivery. Prices are checked on the server and stock is locked, so the last item is never sold twice. Staff order center with refunds and invoices; 94 feature tests.',
+      'Online shop for gaming gear with KHQR or cash on delivery. Prices are checked on the server and stock is locked, so the last item is never sold twice. Staff order center with refunds and invoices; 204 automated tests.',
     image: p8,
     tags: ['React.js', 'Redux Toolkit', 'Laravel', 'PostgreSQL', 'PHPUnit'],
     links: [
